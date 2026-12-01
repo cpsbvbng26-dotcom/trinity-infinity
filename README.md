@@ -24,6 +24,9 @@ trinity-operator の games のノートが、三篇の作用素を繰り返し�
 δ についての連続・狭義の増加・両端の極限は、読んだ文献には見つかりませんでした。
 三篇の数学への寄与は、ゼロのままです。
 ノートの結果のうち、命題 8 と命題 9 の式はゼロで、命題 9 の残りはまだ数えていません。
+Series II 第4節のゲームについては、2026-12-01 に草稿 [trinity-ii-game](https://github.com/cpsbvbng26-dotcom/trinity-ii-game) が続きを置きました。
+その草稿は、均衡の利得の集合が区間 [1/2, 1/√2] の全体で 23 点の凸包に等しいことと、その境目がちょうど 1/√2 であることを示しています。
+この草稿は査読を受けておらず、DOI もありません。
 
 [![検証](https://github.com/cpsbvbng26-dotcom/trinity-infinity/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/trinity-infinity/actions/workflows/verify.yml)
 
@@ -95,7 +98,11 @@ of the note, by Claude Code at the author's request. Part (a) and the formula of
 special cases of known theorems. Continuity and strict increase in δ and the limits at both
 ends were not found in the texts read. The contribution of the three papers to mathematics
 stays zero. Of the note's results, Proposition 8 and the formula of Proposition 9 are zero, and
-the rest of Proposition 9 is not yet counted.
+the rest of Proposition 9 is not yet counted. On 2026-12-01 the draft
+[trinity-ii-game](https://github.com/cpsbvbng26-dotcom/trinity-ii-game) continued the game of
+Series II §4. It shows that the set of equilibrium payoffs equals the convex hull of 23 points
+on the whole interval [1/2, 1/√2], and that the boundary is exactly 1/√2. The draft is not
+peer reviewed and has no DOI.
 
 **First-year work, frozen.** The series is self-study completed by the end of the
 author's first undergraduate year. The three PDFs are frozen. Errata and checks may still be
@@ -341,6 +348,8 @@ aiXiv.science では、この稿は場の公式審査を経ました。
 δ についての連続・狭義の増加・両端の極限は、読んだ文献には見つかりませんでした。
 どちらも、上の「寄与ゼロ」を動かしません。
 予想とその証明は、三篇の外にあります。
+Series II のゲームの均衡の利得の集合は、2026-12-01 に草稿 trinity-ii-game が、区間 [1/2, 1/√2] の全体で求めました。
+この草稿も三篇の外にあり、査読を受けておらず、DOI もありません。
 
 ## どの水準の数学か
 
