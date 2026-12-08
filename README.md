@@ -8,6 +8,11 @@
 凍結は三篇の紙面についての決めです。正誤表と検査は、これからも書き足します。
 前提の一覧は [ASSUMPTIONS.md](ASSUMPTIONS.md)、年表は [TIMELINE.md](TIMELINE.md) にあります。
 
+三篇は、論文ではなく、数学的な試みとして扱います。
+そう扱うことは、2026-12-08 に著者が決めました。
+凍結した PDF は、英語の本文で自らを paper と呼んでいます。
+PDF は凍結しているので、その語も直しません。
+
 この系列には、その後が二つあります。
 一つは科学哲学です。
 三篇の再発見の経路を、ケーススタディ「Machine-mediated Rediscovery」が科学哲学の事例として読んでいます。
@@ -42,10 +47,15 @@ Series II 第4節のゲームについては、2026-12-01 に草稿 [trinity-ii-
 
 Type: Thought experiment and conjecture · Status: Frozen
 
-**What this is.** Three preprints (English, on Zenodo) and an independent audit of them.
+**What this is.** Three mathematical attempts, deposited as preprints (English, on Zenodo), and an
+independent audit of them.
 The 2025 first edition claimed a novel framework. The 2026 revision imposed two conditions —
 every theorem provable as written, every number produced by code that ships — and this
 repository records what survived.
+
+**Not papers.** On 2026-12-08 the author decided that the three are treated not as papers but
+as mathematical attempts. The frozen PDFs call themselves papers in their own English text.
+They are frozen, so that word is not changed.
 
 **What to cite.** Revised Series I is `10.5281/zenodo.22058624`, Series II
 `10.5281/zenodo.22058777`, Series III `10.5281/zenodo.22058964`. The number
@@ -74,30 +84,30 @@ responsibility. **No language model is an author.** The 2025 first draft was **g
 language model (ChatGPT / OpenAI)**: the author supplied the symbol `Ⅲ∞` — three things
 iterated without end — and the mapping, fixed point, convergence and theorem were fitted
 by the model. The frozen PDFs do not say this; see `E4` in [ERRATA.md](ERRATA.md). The
-2026 revision and this repository were written with Claude Code (Anthropic). **The papers
-were not independently derived by a human.**
+2026 revision and this repository were written with Claude Code (Anthropic). **The three
+attempts were not independently derived by a human.**
 
 **Verification.** `python3 verification/independent_check.py` (16 checks),
 `claims_audit.py` (32), `check_errata.py` (111, needs pypdf), `check_route.py` (143).
 Dependencies are in `requirements.txt`. All four run in CI on every push.
 
 **Closed.** On 2026-09-29 the series was closed as a theory. There will be no Series IV.
-The three papers stay as a learning record. What follows them is a teaching module in
+The three mathematical attempts stay as a learning record. What follows them is a teaching module in
 [trinity-operator](https://github.com/cpsbvbng26-dotcom/trinity-operator), written in the
 notation of the Friedkin–Johnsen literature. The errata and the route record stay open for
 corrections.
 
 **Afterwards.** Two things followed the series. The case study "Machine-mediated
-Rediscovery" reads the rediscovery route of the three papers as a case in the philosophy of
-science. The case study is on SSRN as `10.2139/ssrn.7537983` and on aiXiv.science as
+Rediscovery" reads the rediscovery route of the three mathematical attempts as a case in the
+philosophy of science. The case study is on SSRN as `10.2139/ssrn.7537983` and on aiXiv.science as
 `aixiv.261024.000001`. On aiXiv.science it passed the platform's official review. The platform describes its review as a vote of
 language models. Who reviewed this paper was not checked here. The games note in
-trinity-operator applied the operator of the three papers to repeated games and posed the
+trinity-operator applied the operator of the three attempts to repeated games and posed the
 golden-window conjecture. The conjecture was resolved on 2026-11-18, as Propositions 8 and 9
 of the note, by Claude Code at the author's request. Part (a) and the formula of part (b) are
 special cases of known theorems. Continuity and strict increase in δ and the limits at both
-ends were not found in the texts read. The contribution of the three papers to mathematics
-stays zero. Of the note's results, Proposition 8 and the formula of Proposition 9 are zero, and
+ends were not found in the texts read. The contribution of the three mathematical attempts to
+mathematics stays zero. Of the note's results, Proposition 8 and the formula of Proposition 9 are zero, and
 the rest of Proposition 9 is not yet counted. On 2026-12-01 the draft
 [trinity-ii-game](https://github.com/cpsbvbng26-dotcom/trinity-ii-game) continued the game of
 Series II §4. It shows that the set of equilibrium payoffs equals the convex hull of 23 points
@@ -150,7 +160,7 @@ canonical when several exist:
 > 属でいえば、重み付き巡回シフトを線形部に持つ定常アフィン反復である。
 
 英文の定義と、そこに入れる四つの条項は [`ERRATA.md`](ERRATA.md) の `E8` にあります。
-`Trinity-Infinity` は、記録と論文列の題名としてだけ残します。模型の名としては使いません。
+`Trinity-Infinity` は、記録と三篇の系列の題名としてだけ残します。模型の名としては使いません。
 
 論文としての価値は、真であることに尽きる。ただし、いまは条件つきです。
 
@@ -230,7 +240,7 @@ SSRN は、論文が学術的な内容の基準を満たすかを決めると書
 SSRN は、プレプリントを査読しないとも書いています（`SSRN does not peer review preprints`）。
 
 本文は PDF のままです。Markdown への書き起こしはしていません。数式の下付き文字が抽出時に
-別行へ分解されるため、起こすには数式を組み直す必要があり、それは論文を変えることになります。
+別行へ分解されるため、起こすには数式を組み直す必要があり、それは紙面を変えることになります。
 
 ## 確立されたこと
 
@@ -316,7 +326,7 @@ Series III はこの事実を特定したうえで、それが「三」の文化
 外れていた部分。証明が書かれたとおりには通らず（不動点が一意にならない）、
 作用素ノルムとスペクトル半径の区別を落としました。
 
-外れ方に構造があります。論文の設定では `Q` が置換行列 ＝ 直交、`a` が一様なので
+外れ方に構造があります。三篇の設定では `Q` が置換行列 ＝ 直交、`a` が一様なので
 `A = DQ` は正規行列になり、`ρ(A) = ‖A‖₂` が成り立ちます。区別しなくても答えが
 合ってしまいます。**直観が届く範囲の内側では正しく、外側で初めて壊れる**種類の誤りです。
 
@@ -421,7 +431,7 @@ Series II のゲームの均衡の利得の集合は、2026-12-01 に草稿 trin
 いちばん近いのは三つめです。この作用素が扱っているのは、三つの要素が反復して
 一つに収束する系であり、離散時間の線形システムの漸近安定性そのものです。壊れた証明を
 直すのに使った離散リアプノフ方程式 `X − AᵀXA = Q` も、そこの標準道具です。
-論文は数値解析の言葉で書かれていたが、対象は制御の対象でした。
+三篇は数値解析の言葉で書かれていたが、対象は制御の対象でした。
 
 世界大学ランキングは、この件の軸になりません。上の内容は、数値解析や線形システム論を
 開講している大学なら順位に関係なく出てきます。順位で変わるのは進度と周囲の科目であって、
@@ -447,7 +457,7 @@ Series II のゲームの均衡の利得の集合は、2026-12-01 に草稿 trin
 始まり。記号 `Ⅲ∞` がありました。三つのものを、果てまで反復します。それだけです。
 写像も、空間も、距離も、収束も、記号からは出ません（[経路](ROUTE.md#記号が決めたこと決めなかったこと)）。
 
-やったこと。その記号を言語モデルに渡し、出てきた構成を論文として公開しました。
+やったこと。その記号を言語モデルに渡し、出てきた構成をプレプリントとして公開しました。
 中身は `x ← DQx + (I − D)p` という一次の反復で、収束は縮小写像から従うと書きました。
 そこにゲーム理論・機械工学・人工知能のアライメント・気候政策への応用まで載せました。
 
@@ -528,7 +538,7 @@ Series II のゲームの均衡の利得の集合は、2026-12-01 に草稿 trin
 
 ## 撤回されたこと
 
-改訂前の草稿が主張していて、改訂版に残らなかったものです。各論文が自ら列挙しています。
+改訂前の草稿が主張していて、改訂版に残らなかったものです。各篇が自ら列挙しています。
 
 ここでいう「撤回」は、改訂で落とした主張を指します。出版上の retraction ではありません。初版のレコードは生きており、この記録の範囲に撤回通知はありません。
 
@@ -544,7 +554,7 @@ Series II は最後の項目について、**主張を成立させるために�
 実在の過程から距離空間への明示的な写像、その写像が正確だという経験的証拠、そして到達する不動点が
 **望ましい**という規範的議論（到達可能であることとは別の話）。この三つが揃っていませんでした。
 
-### 論文の外で撤回したもの —— 一般向けの電子書籍
+### 三篇の外で撤回したもの —— 一般向けの電子書籍
 
 『グランドセオリーというロマン —— トリニティインフィニティフレームワーク』（Kindle）を、
 著者が販売停止にしました。著者はこの書き物の正式な種別を「マニフェスト」と述べています。
@@ -567,7 +577,7 @@ Zenodo に生きたまま残っています。だから何を撤回したかを�
 元の DOI は生きたままです。改訂版は、誤りを静かに上書きするのではなく、何が落ちたかを項目ごとに書いています。
 
 普通は逆になります。静かに v2 を出すか、他人に指摘されるまで放置されるか。
-残った定理は初等的なもので、それは論文自身が認めています。この系列の価値は定理の大きさではなく、
+残った定理は初等的なもので、それは三篇自身が認めています。この系列の価値は定理の大きさではなく、
 野心的な枠組みを証明とコードの実行に通したとき何が残るか、という測定のほうにあります。
 
 ## 検証
@@ -577,7 +587,7 @@ Zenodo に生きたまま残っています。だから何を撤回したかを�
 | | 問い | 項目 |
 | --- | --- | --- |
 | [`verification/independent_check.py`](verification/independent_check.py) | 定理は正しいか。 証明の記述から独立に実装して、同じ結論に達するか | 16 |
-| [`verification/claims_audit.py`](verification/claims_audit.py) | 紙面に印字されている数字は、その通りに出るか。 論文から数値を書き写し、隣に計算し直した値を並べる | 32 |
+| [`verification/claims_audit.py`](verification/claims_audit.py) | 紙面に印字されている数字は、その通りに出るか。 紙面から数値を書き写し、隣に計算し直した値を並べる | 32 |
 | [`verification/check_errata.py`](verification/check_errata.py) | 正誤表が紙面について述べていることは、紙面と合うか。 PDF から文字を取り出して突き合わせる | 111 |
 | [`verification/check_route.py`](verification/check_route.py) | [ROUTE.md](ROUTE.md) の九段階は、他の文書と食い違わないか。 | 143 |
 
@@ -607,9 +617,9 @@ CI はこのほかに、`verification/check_pages.py` で冒頭の札と位置�
 
 `claims_audit.py` が確かめるのは、たとえば次のようなものです —— Series I の不動点
 `(0.510204, 0.306122, 0.183673)`、Series II の異方的な不動点と 8つの利得の**凸包の体積 4.00**、
-ばね系の `K∞`、Series III の表1の `P² = I` の列。論文の数値を一つも信用しないで読み直せます。
+ばね系の `K∞`、Series III の表1の `P² = I` の列。三篇の数値を一つも信用しないで読み直せます。
 
-なお、各論文は検証スクリプトを同梱していると謳っているが、**そのスクリプトは存在しません**。
+なお、各篇は検証スクリプトを同梱していると謳っているが、**そのスクリプトは存在しません**。
 配布物にも著者の手元にも残っていません（[ERRATA.md](ERRATA.md) の E3）。謳っているのは謝辞だけでは
 なく、三本で合計 **6 箇所**です。ここにある四本は、その代用ではなく別に書いたものです。
 元のスクリプトが何を計算していたかは、もう分かりません。
@@ -629,7 +639,7 @@ PDF そのものの SHA-256 も宣言してあるので、一次資料が差し�
 
 | 対象 | ライセンス |
 | --- | --- |
-| 散文・論文・構造化データ —— `README.md`、`ERRATA.md`、`ROUTE.md`、`pdf/` の三篇 | [CC BY 4.0](LICENSE) |
+| 散文・数学的な試み・構造化データ —— `README.md`、`ERRATA.md`、`ROUTE.md`、`pdf/` の三篇 | [CC BY 4.0](LICENSE) |
 | 実装 —— `verification/` の検査スクリプト | [MIT](LICENSE-CODE) |
 
 実装が MIT であることは、これまでどこにも書いていませんでした。
@@ -665,7 +675,7 @@ A Generalization and Retrospective. Zenodo. https://doi.org/10.5281/zenodo.22058
 このリポジトリ自体も、版を出すたびに Zenodo に保存しています。
 版 1.0.0 の DOI は [10.5281/zenodo.24033961](https://doi.org/10.5281/zenodo.24033961) です。
 すべての版に共通する DOI は [10.5281/zenodo.24033960](https://doi.org/10.5281/zenodo.24033960) で、いちばん新しい版を指します。
-これは PDF・正誤表・検証をまとめたリポジトリの記録です。論文を引くときは、上の三本の DOI を使います。
+これは PDF・正誤表・検証をまとめたリポジトリの記録です。三篇を引くときは、上の三本の DOI を使います。
 
 ### 正誤
 
@@ -683,8 +693,8 @@ II と III が「これを一般化する」と述べている定理の、**撤�
 
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge)](https://claude.com/claude-code)
 
-論文について。 三本とも、起草・数学的定式化・計算による検証にあたって Claude（Anthropic）の
-助力を得ています。各論文の末尾に、どの作業に用いたかの開示文があります。
+三篇について。 三本とも、起草・数学的定式化・計算による検証にあたって Claude（Anthropic）の
+助力を得ています。各篇の末尾に、どの作業に用いたかの開示文があります。
 
 初稿について。 2025年10月の初版は、記号 `Ⅲ∞`（三つのものを果てまで反復する）に
 写像と定理を当てはめる形で、**言語モデル（ChatGPT / OpenAI）が生成したもの**です。三本の PDF にはこの記載が
@@ -694,9 +704,9 @@ II と III が「これを一般化する」と述べている定理の、**撤�
 ありません。
 
 このリポジトリについて。 README の構成と本文、`ERRATA.md`、`CITATION.cff`、および
-`verification/` のスクリプトは、Claude Code（Anthropic）を用いて作成し、実行しました。**論文の PDF には手を入れていません** ——
+`verification/` のスクリプトは、Claude Code（Anthropic）を用いて作成し、実行しました。**三篇の PDF には手を入れていません** ——
 `pdf/` にあるのは配布されたファイルそのものです。README に書いた「確立されたこと」「撤回されたこと」は、
-各論文自身の改訂註と回顧の章にもとづく要約であり、こちらで新たに評価を加えたものではありません。
+各篇自身の改訂註と回顧の章にもとづく要約であり、こちらで新たに評価を加えたものではありません。
 
 検証スクリプトが報告する数値は、すべて実行して得たものです。いずれの主張についても、
 責任は著者（根本卓哉）にあります。言語モデルは著作者ではありません。
@@ -710,7 +720,7 @@ II と III が「これを一般化する」と述べている定理の、**撤�
 | 道具 | 使ったところ | 確かめた人 |
 | --- | --- | --- |
 | ChatGPT（OpenAI） | 2025年10月の初版の生成。記号 `Ⅲ∞` に写像・不動点・収束・定理を当てはめた | 人の手で独立に導いてはいない。紙面に記載が無いことは [ERRATA.md](ERRATA.md) の `E4` |
-| Claude（Anthropic） | 三本の起草・数学的定式化・計算による検証の助力 | 著者。各論文の末尾に開示文がある |
+| Claude（Anthropic） | 三本の起草・数学的定式化・計算による検証の助力 | 著者。各篇の末尾に開示文がある |
 | Claude Code（Anthropic） | README・`ERRATA.md`・`CITATION.cff`・`verification/` のスクリプトの作成と実行 | 著者。数値はすべて実行して得たもの |
 
 ## この記録の外側
