@@ -474,7 +474,7 @@ TITLES = {
 }
 
 print()
-print("論文に印字されている数値の突き合わせ")
+print("三篇に印字されている数値の突き合わせ")
 print("=" * 62)
 for paper in ("I", "II", "III"):
     print()
@@ -518,4 +518,4 @@ if wrong:
     for w in wrong:
         print("  - " + w)
     sys.exit(1)
-print("三本の論文に印字されている数値は、すべて計算し直して確認できました。")
+print("三篇に印字されている数値は、すべて計算し直して確認できました。")

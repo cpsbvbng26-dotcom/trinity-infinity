@@ -284,14 +284,14 @@ _JA_NEED = ("ケーススタディ「Machine-mediated Rediscovery」",
             "この稿を誰が審査したかは、確かめていません。", "trinity-operator の games のノート", "黄金比の窓の予想",
             "2026-11-18 にノートの命題 8 と 9 で解決しました。", "(a) と (b) の式は、既知の定理の特別な場合です。",
             "δ についての連続・狭義の増加・両端の極限は、読んだ文献には見つかりませんでした。")
-_EN_NEED = ('The case study "Machine-mediated Rediscovery" reads the rediscovery route of the three papers as a case in the philosophy of science',
+_EN_NEED = ('The case study "Machine-mediated Rediscovery" reads the rediscovery route of the three mathematical attempts as a case in the philosophy of science',
             "The case study is on SSRN as `10.2139/ssrn.7537983` and on aiXiv.science as `aixiv.261024.000001`.",
             "it passed the platform's official review.",
             "The platform describes its review as a vote of language models.", "Who reviewed this paper was not checked here.",
             "posed the golden-window conjecture.", "The conjecture was resolved on 2026-11-18, as Propositions 8 and 9 of the note",
             "Part (a) and the formula of part (b) are special cases of known theorems.",
             "Continuity and strict increase in δ and the limits at both ends were not found in the texts read.",
-            "The contribution of the three papers to mathematics stays zero.")
+            "The contribution of the three mathematical attempts to mathematics stays zero.")
 
 
 def _section(text, head):

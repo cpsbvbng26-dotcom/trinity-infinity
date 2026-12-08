@@ -11,6 +11,7 @@ CI は trinity-operator を別に checkout して、その場所を渡してい�
 見るもの。
   1. README の冒頭の札（種類と状態）と、思考実験としての位置づけの一文。
   2. 学部一年次までの成果で、紙面は凍結している、と書いてあること。
+     三篇を論文ではなく数学的な試みとして扱うと、日付つきで書いてあること。
   3. CITATION.cff の type と、.zenodo.json の関連識別子。
   4. ASSUMPTIONS.md の表。紙面の文が PDF に一字一句あるか、展望の段の語が
      trinity-operator の README と同じか、番号が欠けていないか。
@@ -101,6 +102,34 @@ check("年表にも書いてある", FIRST in TIMELINE)
 check("英語の欄が、検査の注釈が日本語であることを断っている",
       "comments, docstrings and printed messages are in Japanese" in README)
 
+# 2026-12-08 に著者が決めた。三篇は論文ではなく、数学的な試みとして扱う。
+# 凍結した紙面は自らを paper と呼んでおり、それは直さない。冒頭と英語の欄の両方に、日付つきで置く。
+_ATTEMPT_JA = ("三篇は、論文ではなく、数学的な試みとして扱います。",
+               "そう扱うことは、2026-12-08 に著者が決めました。",
+               "凍結した PDF は、英語の本文で自らを paper と呼んでいます。",
+               "PDF は凍結しているので、その語も直しません。")
+_ATTEMPT_EN = ("On 2026-12-08 the author decided that the three are treated not as papers but as mathematical attempts.",
+               "The frozen PDFs call themselves papers in their own English text.",
+               "They are frozen, so that word is not changed.")
+
+
+def _attempt_problems(text):
+    top = text.split("\n<details>")[0]
+    en = re.sub(r"\s+", " ", text[text.find("<details>"):text.find("</details>")])
+    return ([w for w in _ATTEMPT_JA if w not in top]
+            + [w for w in _ATTEMPT_EN if w not in en])
+
+
+_atp = _attempt_problems(README)
+check("三篇を論文ではなく数学的な試みとして扱うことと、紙面の語を直さないことが、冒頭と英語の欄に日付つきである",
+      not _atp, (_atp[0][:30] if _atp else ""))
+_atb = [_attempt_problems(README.replace("数学的な試みとして扱います。", "論文として扱います。", 1)),
+        _attempt_problems(README.replace("2026-12-08 に著者が決めました。", "著者が決めました。", 1)),
+        _attempt_problems(README.replace("その語も直しません。", "その語を直しました。", 1)),
+        _attempt_problems(README.replace("treated not as papers but\nas mathematical attempts", "treated as papers", 1))]
+check("壊して確かめる：扱い・日付・紙面の語・英語の欄のどれを崩しても落ちる（%d / %d）"
+      % (sum(1 for b in _atb if b), len(_atb)), all(_atb))
+
 # ------------------------------------------------------------ 3. 引用情報
 print("\n3. CITATION.cff と .zenodo.json")
 m = re.search(r"^type:\s*(\S+)\s*$", CITATION, re.M)
@@ -111,7 +140,7 @@ i = README.find("## 三本")
 papers = re.findall(r"10\.5281/zenodo\.\d+", README[i:README.find("\n## ", i + 3)]) if i >= 0 else []
 papers = sorted(set(papers))
 rel = ZENODO.get("related_identifiers", [])
-check("README の三本の表から、論文の DOI が三つ読める", len(papers) == 3, ", ".join(papers))
+check("README の三本の表から、三篇の DOI が三つ読める", len(papers) == 3, ", ".join(papers))
 for doi in papers:
     check("保存版が %s を isSupplementTo で指している" % doi,
           any(r.get("identifier") == doi and r.get("relation") == "isSupplementTo" for r in rel))
