@@ -162,7 +162,7 @@ canonical when several exist:
 英文の定義と、そこに入れる四つの条項は [`ERRATA.md`](ERRATA.md) の `E8` にあります。
 `Trinity-Infinity` は、記録と三篇の系列の題名としてだけ残します。模型の名としては使いません。
 
-論文としての価値は、真であることに尽きる。ただし、いまは条件つきです。
+数学的な試みとしての価値は、真であることに尽きる。ただし、いまは条件つきです。
 
 三篇は新しい数学理論を主張していません
 （Series I の要旨 —— `not as a new mathematical theory, but as a conceptual lens`）。
